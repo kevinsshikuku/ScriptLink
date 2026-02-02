@@ -1,0 +1,130 @@
+:root {
+  --bg: #f6f0ea;
+  --bg-2: #efe5dd;
+  --ink: #2b2723;
+  --muted: #6a6058;
+  --accent: #bf725b;
+  --accent-strong: #a85f4b;
+  --accent-soft: #d7a496;
+  --border: #d8cdc3;
+  --panel: #ffffff;
+  --panel-2: #fbf7f3;
+  --surface: #fffdf9;
+  --surface-2: #f7efe8;
+  --chip-bg: #f0e4d0;
+  --notice-bg: #fff1ea;
+  --notice-border: #e4b9ad;
+  --notice-text: #8c4a39;
+  --shadow: 0 12px 32px rgba(45, 42, 38, 0.12);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --transition: 180ms ease;
+  --focus: #bf725b;
+}
+
+[data-theme="dark"] {
+  --bg: #1d1b19;
+  --bg-2: #24211f;
+  --ink: #f2ece5;
+  --muted: #b4aba2;
+  --accent: #bf725b;
+  --accent-strong: #d19986;
+  --accent-soft: #8f5a4a;
+  --border: #3a332d;
+  --panel: #252320;
+  --panel-2: #2c2926;
+  --surface: #201e1c;
+  --surface-2: #2d2926;
+  --chip-bg: #3a332b;
+  --notice-bg: #3a2b25;
+  --notice-border: #6a3e2d;
+  --notice-text: #f2c9b8;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --focus: #d19986;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", "Noto Sans", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top, var(--surface-2), var(--bg));
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  padding: 9px 16px;
+  border-radius: 0 !important;
+  cursor: pointer;
+  transition: var(--transition);
+  color: var(--ink);
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(45, 42, 38, 0.12);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+button.primary {
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #fff;
+  border-color: transparent;
+}
+
+button.ghost {
+  background: transparent;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.error-fallback {
+  min-height: 100vh;
+  padding: 48px;
+  background: #0f0e0d;
+  color: #f1ece6;
+  font-family: "Avenir Next", "Segoe UI", "Noto Sans", sans-serif;
+}
+
+.error-fallback h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.error-fallback p {
+  margin: 0;
+  color: #b8afa7;
+}
+
+.error-details {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(191, 114, 91, 0.3);
+  color: #f1ece6;
+  font-size: 12px;
+  white-space: pre-wrap;
+  max-height: 50vh;
+  overflow: auto;
+}
